@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fashionista — E-Commerce UI (HTML & CSS)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#">FASHIONISTA</a>
+
+      <div class="search-wrap">
+        <label for="search" class="visually-hidden">Search products</label>
+        <input id="search" class="search" type="search" placeholder="Search products, e.g. denim jacket" />
+      </div>
+
+      <div class="nav-actions">
+        <a href="#" class="nav-link">Login</a>
+        <a href="#" class="nav-link cart">Cart <span class="cart-badge">3</span></a>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <small class="eyebrow">New Arrival · Limited Time</small>
+      <h1>Summer Sale — Up to <span class="accent">50% OFF</span></h1>
+      <p class="lead">Refresh your wardrobe with season essentials. Free shipping on orders over ₹2,000.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#">Shop Men's</a>
+        <a class="btn ghost" href="#">Shop Women's</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="flash">
+    <div class="flash-inner">
+      <span class="flash-text">FLASH SALE: Extra 20% OFF selected items — Today only!</span>
+      <span class="flash-cta">Hurry, limited stock.</span>
+    </div>
+  </div>
+
+  
+  <div class="container">
+    
+    <aside class="sidebar">
+      <h3>Filters</h3>
+
+      <div class="filter-group">
+        <h4>Category</h4>
+        <label><input type="checkbox" /> Men</label>
+        <label><input type="checkbox" /> Women</label>
+        <label><input type="checkbox" /> Accessories</label>
+      </div>
+
+      <div class="filter-group">
+        <h4>Price</h4>
+        <label><input type="checkbox" /> ₹0 — ₹1,000</label>
+        <label><input type="checkbox" /> ₹1,000 — ₹3,000</label>
+        <label><input type="checkbox" /> ₹3,000 — ₹6,000</label>
+      </div>
+
+      <div class="filter-group">
+        <h4>Color</h4>
+        <div class="color-swatches">
+          <label class="swatch"><input type="checkbox" /> <span class="dot black"></span> Black</label>
+          <label class="swatch"><input type="checkbox" /> <span class="dot blue"></span> Blue</label>
+          <label class="swatch"><input type="checkbox" /> <span class="dot red"></span> Red</label>
+        </div>
+      </div>
+    </aside>
+
+    
+    <main class="main">
+
+      
+      <section class="section categories">
+        <h2>Featured Categories</h2>
+        <div class="grid category-grid">
+          <a class="card category-card" href="#">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=60" alt="Men" />
+            <div class="card-body">
+              <h3>Men</h3>
+            </div>
+          </a>
+
+          <a class="card category-card" href="#">
+            <img src="https://thumbs.dreamstime.com/b/business-woman-black-jacket-beige-skirt-no-face-light-business-woman-black-jacket-beige-skirt-no-face-224283049.jpg" alt="Women" />
+            <div class="card-body">
+              <h3>Women</h3>
+            </div>
+          </a>
+
+          <a class="card category-card" href="#">
+            <img src="https://images-cdn.ubuy.co.in/667f290ace94bf696a7d8b18-fasacco-gold-jewelry-sets-for-women.jpg" alt="Accessories" />
+            <div class="card-body">
+              <h3>Accessories</h3>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      
+      <section class="section products">
+        <div class="section-head">
+          <h2>Latest Products</h2>
+          <div class="sort">Showing <strong>12</strong> results</div>
+        </div>
+
+        <div class="grid product-grid">
+          
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://m.media-amazon.com/images/I/51Vw4hO3eGL._AC_UY1100_.jpg" alt="Denim Jacket" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">Classic Denim Jacket</h3>
+              <div class="meta">
+                <span class="price">₹1,999</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://www.shutterstock.com/image-photo/lima-peru-21-may-2025-260nw-2646617191.jpg" alt="Sneakers" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">White Sneakers</h3>
+              <div class="meta">
+                <span class="price">₹1,499</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://www.jiomart.com/images/product/original/rv0qy4cinz/fabflee-women-red-printed-chiffon-a-line-dress-red-product-images-rv0qy4cinz-0-202209202130.jpg?im=Resize=(500,630)" alt="Floral Dress" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">Summer Floral Dress</h3>
+              <div class="meta">
+                <span class="price">₹1,299</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://thumbs.dreamstime.com/b/clean-e-commerce-website-displaying-collection-premium-leather-handbags-digital-358889016.jpg" alt="Handbag" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">Leather Handbag</h3>
+              <div class="meta">
+                <span class="price">₹2,999</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://nobero.com/cdn/shop/files/Graphite_65f74d42-afe0-44a7-84bf-4ed905b4a9e1.jpg?v=1761029286" alt="Hoodie" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">Black Hoodie</h3>
+              <div class="meta">
+                <span class="price">₹2,499</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/jean/2/k/g/32-j-1320-blue-kashian-original-imagz9cwk22hhgxv.jpeg?q=70" alt="Jeans" />
+            </figure>
+            <div class="card-body">
+              <h3 class="title">Blue Jeans</h3>
+              <div class="meta">
+                <span class="price">₹1,799</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+         
+          <article class="card product-card">
+            <figure class="card-media">
+              <img src="https://voilastudio.in/voilastudio_myntra/images/booking_product_images/eCommerce_photography_capsmarket_(2).webp"alt="cap" />   </figure>
+            <div class="card-body">
+              <h3 class="title">Classic Cap</h3>
+              <div class="meta">
+                <span class="price">₹499</span>
+                <button class="btn small">Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="section best-sellers">
+        <h2>Best Sellers</h2>
+        <div class="grid product-grid">
+          <article class="card product-card small">
+            <img src="https://m.media-amazon.com/images/I/61VBoym3H0L._AC_UY1100_.jpg" alt="Best 1" height="300px">
+            <div class="card-body">
+              <h3 class="title">Slim Fit Shirt</h3>
+              <span class="price">₹1,299</span>
+            </div>
+          </article>
+
+          <article class="card product-card small">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIvttZyE-5Ht5MtVFIx16BZMAjY2WezKMGXQ&s" alt="Best 2">
+            <div class="card-body">
+              <h3 class="title">Leather Belt</h3>
+              <span class="price">₹799</span>
+            </div>
+          </article>
+
+          <article class="card product-card small">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2024/10/460441263/HE/JW/SE/29209603/e-commerce-mens-sunglasses-photography-500x500.jpeg" alt="Best 3">
+            <div class="card-body">
+              <h3 class="title">Sunglasses</h3>
+              <span class="price">₹649</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      
+      <section class="section testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="grid test-grid">
+          <blockquote class="test-card">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="avatar">
+            <p>“Amazing quality and super fast delivery. I love the fit!”</p>
+            <cite>— Aisha</cite>
+          </blockquote>
+
+          <blockquote class="test-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStd0IoCa3JzGWnz0DsUTHkuEMHWr6aFPerOUSxSNfFOkrLLO-6nn-MEEG-diWKdFnHUko&usqp=CAU" alt="avatar">
+            <p>“Great discounts and the fabric is top notch. Recommended.”</p>
+            <cite>— Rohit</cite>
+          </blockquote>
+
+          <blockquote class="test-card">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=120&q=60" alt="avatar">
+            <p>“Customer care was quick and responsive — great experience!”</p>
+            <cite>— Priya</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      
+      <section class="section newsletter">
+        <div class="newsletter-inner">
+          <h2>Subscribe to our Newsletter</h2>
+          <p>Get early access to promotions and new drops. No spam — unsubscribe anytime.</p>
+
+          <form class="newsletter-form" action="#" method="post" onsubmit="return false;">
+            <label class="visually-hidden" for="email">Email address</label>
+            <input id="email" type="email" placeholder="Enter your email" required />
+            <button class="btn primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand" href="#">FASHIONISTA</a>
+        <p class="small">© <span id="year">2025</span> Fashionista. All rights reserved.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Accessories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul class="social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
